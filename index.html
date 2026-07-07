@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دليل أدوات الذكاء الاصطناعي المجانية | أ. فاطمة أحمد المعشني</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="كتيب تفاعلي شامل يضم أكثر من 70 أداة من أدوات الذكاء الاصطناعي المجانية والمصنفة حسب الاستخدام لخدمة التعليم والعمل والإبداع. من إعداد أ. فاطمة أحمد المعشني.">
+    <meta name="keywords" content="ذكاء اصطناعي, أدوات مجانية, فاطمة المعشني, الكلية المهنية بصلالة, ChatGPT, Gemini, Claude, تعليم, تصميم, برمجة">
+    <meta name="author" content="أ. فاطمة أحمد المعشني">
+    
+    <!-- Open Graph for Social Sharing -->
+    <meta property="og:title" content="دليل أدوات الذكاء الاصطناعي المجانية | أ. فاطمة أحمد المعشني">
+    <meta property="og:description" content="كتيب تفاعلي شامل يضم أكثر من 70 أداة ذكاء اصطناعي مصنفة ومجانية لخدمة الطلاب والتربويين والمطورين.">
+    <meta property="og:type" content="website">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Background elements for ambient glow -->
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+    <div class="ambient-glow glow-3"></div>
+
+    <!-- Header Section -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo-area">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <div class="logo-text">
+                    <h1 id="site-title">كتيب أدوات الذكاء الاصطناعي المجانية</h1>
+                    <p class="creator-credit" id="header-credit">من إعداد أ. فاطمة أحمد المعشني - الكلية المهنية بصلالة</p>
+                </div>
+            </div>
+            
+            <div class="header-actions">
+                <!-- Random tool suggester -->
+                <button id="btn-random" class="btn btn-secondary btn-icon" title="اقترح أداة عشوائية">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z" />
+                    </svg>
+                    <span id="txt-random">اقترح أداة</span>
+                </button>
+                
+                <!-- Language Toggle -->
+                <button id="btn-lang" class="btn btn-primary btn-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <line x1="2" y1="12" x2="22" y2="12"></line>
+                        <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                    </svg>
+                    <span id="lang-label">English</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="hero-content">
+                <div class="badge-accent" id="hero-badge">موسوعة رقمية شاملة</div>
+                <h2 id="hero-title">دليلك الذكي لأبرز تطبيقات وحلول الذكاء الاصطناعي</h2>
+                <p id="hero-subtitle">اكتشف أكثر من 70 أداة ذكاء اصطناعي مجانية ومصنفة لتسهيل التدريس، التصميم، البرمجة، والبحث العلمي في منصة واحدة متكاملة.</p>
+                
+                <!-- Author Highlight Panel -->
+                <div class="author-highlight-box">
+                    <span class="highlight-icon">🎓</span>
+                    <div>
+                        <strong id="author-label">رؤيتنا التعليمية:</strong>
+                        <span id="author-statement">تمكين الدارسين والمعلمين في الكلية المهنية بصلالة وخارجها من مواكبة العصر الرقمي بأدوات عملية وموثوقة.</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Statistics Cards -->
+            <div class="stats-container">
+                <div class="stat-card">
+                    <div class="stat-num" id="stat-count-tools">70</div>
+                    <div class="stat-label" id="stat-lbl-tools">أداة ذكاء اصطناعي</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-num" id="stat-count-cats">7</div>
+                    <div class="stat-label" id="stat-lbl-cats">مجموعات مصنفة</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-num">100%</div>
+                    <div class="stat-label" id="stat-lbl-free">دخول مجاني / تجريبي</div>
+                </div>
+                <div class="stat-card bookmark-stat" id="stat-favs-box">
+                    <div class="stat-num" id="stat-count-favs">0</div>
+                    <div class="stat-label" id="stat-lbl-favs">الأدوات المفضلة</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Search and Filters Area -->
+        <section class="controls-section">
+            <div class="search-box-wrapper">
+                <div class="search-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                </div>
+                <input type="text" id="search-input" placeholder="ابحث عن أداة بالاسم أو الوظيفة أو الكلمات المفتاحية..." autocomplete="off">
+                <button id="btn-clear-search" class="clear-search-btn" title="مسح البحث">×</button>
+            </div>
+
+            <!-- Categories Tabs -->
+            <div class="categories-tabs-wrapper">
+                <div class="categories-tabs" id="categories-container" role="tablist">
+                    <!-- Categories pills will be dynamically generated by JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Tools Grid Section -->
+        <section class="tools-section">
+            <div class="grid-header">
+                <h3 id="grid-title">قائمة الأدوات</h3>
+                <span class="results-count" id="results-count">عرض 70 أداة</span>
+            </div>
+            
+            <div class="tools-grid" id="tools-grid">
+                <!-- Tool cards will be dynamically generated by JS -->
+            </div>
+            
+            <!-- Empty State -->
+            <div class="empty-state" id="empty-state" style="display: none;">
+                <div class="empty-icon">🔍</div>
+                <h4 id="empty-title">لم نجد أي نتائج تطابق بحثك</h4>
+                <p id="empty-desc">جرّب استخدام كلمات مفتاحية أخرى أو تصفح الأقسام المختلفة.</p>
+                <button id="btn-reset-filters" class="btn btn-primary" id="empty-btn">إعادة ضبط التصفية</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Tool Details Modal -->
+    <div class="modal-overlay" id="detail-modal" style="display: none;" role="dialog" aria-modal="true">
+        <div class="modal-content">
+            <button class="modal-close" id="modal-close-btn" aria-label="إغلاق">&times;</button>
+            
+            <div class="modal-header-section">
+                <div class="modal-tool-icon" id="modal-tool-icon">A</div>
+                <div class="modal-title-area">
+                    <div class="modal-cat-badge" id="modal-cat-badge">البرمجة والتطوير</div>
+                    <h2 class="modal-tool-title" id="modal-tool-title">اسم الأداة</h2>
+                    <div class="modal-pricing-tag" id="modal-pricing-tag">مجاني بالكامل</div>
+                </div>
+            </div>
+
+            <div class="modal-body-section">
+                <h3 id="modal-lbl-desc">وصف الأداة:</h3>
+                <p class="modal-description" id="modal-description">هذا النص يعبر عن الوصف التفصيلي للأداة.</p>
+                
+                <h3 id="modal-lbl-features">الميزات الرئيسية للأداة:</h3>
+                <ul class="modal-features-list" id="modal-features-list">
+                    <li>ميزة أولى للأداة</li>
+                    <li>ميزة ثانية للأداة</li>
+                </ul>
+            </div>
+
+            <div class="modal-footer-actions">
+                <button id="btn-modal-favorite" class="btn btn-secondary btn-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="heart-icon">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                    </svg>
+                    <span id="modal-fav-text">أضف للمفضلة</span>
+                </button>
+                
+                <button id="btn-modal-copy" class="btn btn-secondary btn-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                        <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                    </svg>
+                    <span id="modal-copy-text">نسخ الرابط</span>
+                </button>
+                
+                <a id="btn-modal-visit" href="#" target="_blank" class="btn btn-primary btn-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                        <polyline points="15 3 21 3 21 9"></polyline>
+                        <line x1="10" y1="14" x2="21" y2="3"></line>
+                    </svg>
+                    <span id="modal-visit-text">زيارة الموقع</span>
+                </a>
+            </div>
+
+            <!-- Modal Author Credit -->
+            <div class="modal-credit-footer">
+                <span class="credit-badge">💡</span>
+                <p id="modal-credit-desc">كتيب أدوات الذكاء الاصطناعي - من إعداد أ. فاطمة أحمد المعشني (الكلية المهنية بصلالة)</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sticky Bottom Creator Credit Banner for Mobile -->
+    <div class="sticky-credit-banner" id="sticky-banner">
+        <span>📖 من إعداد أ. فاطمة أحمد المعشني - الكلية المهنية بصلالة</span>
+    </div>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <div class="logo-icon footer-logo">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 2L2 7L12 12L22 7L12 2Z"/>
+                        <path d="M2 17L12 22L22 17"/>
+                        <path d="M2 12L12 17L22 12"/>
+                    </svg>
+                </div>
+                <div>
+                    <h4 id="footer-title">كتيب أدوات الذكاء الاصطناعي المجانية</h4>
+                    <p id="footer-subtitle">منصة رقمية مساندة للتعلم الفعال والتصميم والابتكار الرقمي.</p>
+                </div>
+            </div>
+            
+            <div class="footer-credit-text">
+                <p id="footer-author">من إعداد: أ. فاطمة أحمد المعشني</p>
+                <p id="footer-org">الكلية المهنية بصلالة - سلطنة عُمان</p>
+                <p class="footer-copy">&copy; 2026 جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Load scripts -->
+    <script src="tools-data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
